@@ -1,5 +1,8 @@
 # TaskFlow — Landing Page & UI Implementation
 
+[![Live Demo](https://img.shields.io/badge/demo-online-6c47ff?style=for-the-badge)](https://tu-usuario.github.io/taskflow-landing/)
+[![Repo](https://img.shields.io/badge/repo-GitHub-181717?style=for-the-badge)](https://github.com/tu-usuario/taskflow-landing)
+
 ![Movil y Escritorio](assets/screenshots/Capture.png)
 
 Landing page de marketing y demostración interactiva desarrollada para **TaskFlow**, una herramienta de gestión de sprints y flujos de trabajo orientada a equipos remotos[cite: 1, 2, 3].
