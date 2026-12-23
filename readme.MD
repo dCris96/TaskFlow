@@ -1,6 +1,6 @@
 # TaskFlow — Landing Page & UI Implementation
 
-![Movil y Escritorio](assets/screenshots/capture.png)
+![Movil y Escritorio](assets/screenshots/Capture.png)
 
 Landing page de marketing y demostración interactiva desarrollada para **TaskFlow**, una herramienta de gestión de sprints y flujos de trabajo orientada a equipos remotos[cite: 1, 2, 3].
 
