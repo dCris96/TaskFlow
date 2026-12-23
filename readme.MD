@@ -1,7 +1,7 @@
 # TaskFlow — Landing Page & UI Implementation
 
-[![Live Demo](https://img.shields.io/badge/demo-online-6c47ff?style=for-the-badge)](https://tu-usuario.github.io/taskflow-landing/)
-[![Repo](https://img.shields.io/badge/repo-GitHub-181717?style=for-the-badge)](https://github.com/tu-usuario/taskflow-landing)
+[![Live Demo](https://img.shields.io/badge/demo-online-DCFCE7?style=for-the-badge)](https://dcris96.github.io/TaskFlow/)
+[![Repo](https://img.shields.io/badge/repo-GitHub-5B3DF5?style=for-the-badge)](https://github.com/dCris96/TaskFlow)
 
 ![Movil y Escritorio](assets/screenshots/Capture.png)
 
