@@ -293,20 +293,6 @@
       align-items: center;
     }
 
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(79, 70, 229, 0.16);
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 22px;
-    }
-
     .badge-dot {
       width: 7px;
       height: 7px;
@@ -905,25 +891,28 @@
     }
 
     .faq-icon {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      font-weight: 600;
-      flex-shrink: 0;
-      transition: transform 0.35s var(--ease-out-expo), background-color 0.25s ease, color 0.25s ease;
-    }
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0; /* evita espacio extra de línea */
+  flex-shrink: 0;
+  transition: transform 0.35s var(--ease-out-expo), background-color 0.25s ease, color 0.25s ease;
+}
 
-    .faq-item.is-open .faq-icon {
-      transform: rotate(45deg);
-      background-color: var(--accent);
-      color: #FFFFFF;
-    }
+.faq-icon svg {
+  display: block;
+}
+
+.faq-item.is-open .faq-icon {
+  transform: rotate(45deg);
+  background-color: var(--accent);
+  color: #FFFFFF;
+}
 
     /* Animación de acordeón ultra fluida sin recalcular alturas bruscas */
     .faq-content-wrapper {

@@ -7,11 +7,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
 
-  <!-- =====A. NAVBAR============== -->
+  <!-- =====Header de navegación============== -->
   <header class="navbar" id="navbar">
     <div class="container navbar-inner">
       <a href="#" class="logo" aria-label="TaskFlow Home">
@@ -21,7 +21,7 @@
         <span>TaskFlow</span>
       </a>
 
-      <!-- Enlaces Desktop -->
+      <!-- Enlaces Escritorio -->
       <nav class="nav-links" aria-label="Main Navigation">
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
@@ -47,7 +47,7 @@
       </div>
     </div>
 
-    <!-- Panel desplegable Móvil -->
+    <!-- Menú Móvil -->
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
       <nav class="mobile-nav-links" aria-label="Mobile Navigation">
         <a href="#features" class="mobile-link">Features</a>
@@ -59,18 +59,11 @@
   </header>
 
   <main>
-    <!-- ======================================================================
-         B. HERO SECTION
-         ====================================================================== -->
+    <!-- ========= SECCION - HERO ============= -->
     <section class="hero">
       <div class="container hero-grid">
-        <!-- Columna izquierda (50% texto) -->
-        <div class="hero-content">
-          <div class="hero-badge reveal">
-            <span class="badge-dot"></span>
-            <span>New: Automated Time Tracking</span>
-          </div>
 
+        <div class="hero-content">
           <h1 class="hero-title reveal delay-1">
             Organize your team’s work without the chaos.
           </h1>
@@ -85,10 +78,8 @@
           </div>
         </div>
 
-        <!-- Columna derecha (50% Dashboard Mockup vectorial) -->
         <div class="mockup-perspective reveal delay-2">
           <div class="dashboard-window" id="dashboardMockup" aria-label="TaskFlow Sprint Board Preview">
-            <!-- Barra superior de ventana -->
             <div class="window-topbar">
               <div class="window-dots">
                 <span class="window-dot dot-red"></span>
@@ -98,7 +89,6 @@
               <div class="window-tab">Sprint Board</div>
             </div>
 
-            <!-- Cabecera del tablero -->
             <div class="board-header">
               <span class="board-title">Sprint Board</span>
               <div class="board-controls">
@@ -113,9 +103,7 @@
               </div>
             </div>
 
-            <!-- 3 Columnas Kanban -->
             <div class="kanban-grid">
-              <!-- Columna 1: To Do -->
               <div class="kanban-col">
                 <div class="kanban-col-header">
                   <span>To Do</span>
@@ -141,7 +129,6 @@
                 <div class="kanban-add">+</div>
               </div>
 
-              <!-- Columna 2: In Progress -->
               <div class="kanban-col">
                 <div class="kanban-col-header">
                   <span>In Progress</span>
@@ -167,7 +154,6 @@
                 <div class="kanban-add">+</div>
               </div>
 
-              <!-- Columna 3: Done -->
               <div class="kanban-col">
                 <div class="kanban-col-header">
                   <span>Done</span>
@@ -194,7 +180,6 @@
               </div>
             </div>
 
-            <!-- Barra de progreso inferior al 78% -->
             <div class="progress-box">
               <div class="progress-header">
                 <span class="progress-label">Progress</span>
@@ -211,9 +196,7 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         C. SECCIÓN DE BENEFICIOS ("Features" — 3 columnas)
-         ====================================================================== -->
+    <!-- =========== SECCION - BENEFICIOS ============ -->
     <section class="section" id="features">
       <div class="container">
         <div class="section-header reveal">
@@ -221,7 +204,6 @@
         </div>
 
         <div class="features-grid">
-          <!-- Tarjeta 1 -->
           <article class="feature-card reveal delay-1">
             <div class="feature-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -232,7 +214,6 @@
             <p>Automate repetitive task assignments and keep everyone aligned.</p>
           </article>
 
-          <!-- Tarjeta 2 -->
           <article class="feature-card reveal delay-2">
             <div class="feature-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -245,7 +226,6 @@
             <p>Spot bottlenecks early with clear visual timelines and reports.</p>
           </article>
 
-          <!-- Tarjeta 3 -->
           <article class="feature-card reveal delay-3">
             <div class="feature-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -260,9 +240,7 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         D. TABLA DE PRECIOS ("Pricing" — Toggle interactivo JS)
-         ====================================================================== -->
+    <!-- ======= SECCION - PRECIOS =========== -->
     <section class="section" id="pricing">
       <div class="container">
         <div class="section-header reveal">
@@ -286,7 +264,6 @@
         </div>
 
         <div class="pricing-grid">
-          <!-- Plan 1: Basic -->
           <article class="pricing-card reveal delay-1">
             <h3 class="plan-name">Basic</h3>
             <div class="plan-price">
@@ -313,7 +290,6 @@
             <a href="#" class="btn btn-outline">Get Started</a>
           </article>
 
-          <!-- Plan 2: Pro (Destacada) -->
           <article class="pricing-card popular reveal delay-2">
             <span class="popular-tag">Most Popular</span>
             <h3 class="plan-name">Pro</h3>
@@ -341,7 +317,6 @@
             <a href="#" class="btn btn-primary">Start Free Trial</a>
           </article>
 
-          <!-- Plan 3: Team -->
           <article class="pricing-card reveal delay-3">
             <h3 class="plan-name">Team</h3>
             <div class="plan-price">
@@ -371,9 +346,7 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         E. PREGUNTAS FRECUENTES ("FAQ" — Acordeón JS)
-         ====================================================================== -->
+    <!-- ========== SECCION - FAQ ============== -->
     <section class="section" id="faq">
       <div class="container faq-container">
         <div class="section-header reveal">
@@ -381,11 +354,12 @@
         </div>
 
         <div class="faq-list reveal delay-1">
-          <!-- Pregunta 1 -->
           <div class="faq-item is-open">
             <button class="faq-trigger" aria-expanded="true">
               <span>Can I cancel my subscription anytime?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M7 2.5v9M2.5 7h9" />
+  </svg></span>
             </button>
             <div class="faq-content-wrapper">
               <div class="faq-content">
@@ -394,11 +368,12 @@
             </div>
           </div>
 
-          <!-- Pregunta 2 -->
           <div class="faq-item">
             <button class="faq-trigger" aria-expanded="false">
               <span>Do you offer a free trial for teams?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M7 2.5v9M2.5 7h9" />
+  </svg></span>
             </button>
             <div class="faq-content-wrapper">
               <div class="faq-content">
@@ -407,11 +382,12 @@
             </div>
           </div>
 
-          <!-- Pregunta 3 -->
           <div class="faq-item">
             <button class="faq-trigger" aria-expanded="false">
               <span>Can I import my tasks from Trello or Asana?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M7 2.5v9M2.5 7h9" />
+  </svg></span>
             </button>
             <div class="faq-content-wrapper">
               <div class="faq-content">
@@ -420,11 +396,12 @@
             </div>
           </div>
 
-          <!-- Pregunta 4 -->
           <div class="faq-item">
             <button class="faq-trigger" aria-expanded="false">
               <span>Is my team's data secure?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
+              <span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M7 2.5v9M2.5 7h9" />
+  </svg></span>
             </button>
             <div class="faq-content-wrapper">
               <div class="faq-content">
@@ -437,9 +414,7 @@
     </section>
   </main>
 
-  <!-- ========================================================================
-       F. FOOTER
-       ======================================================================== -->
+  <!-- =========== FOOTER =========== -->
   <footer class="footer">
     <div class="container footer-inner">
       <a href="#" class="logo">
@@ -458,6 +433,6 @@
       </div>
     </div>
   </footer>
-  <script src="main.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
